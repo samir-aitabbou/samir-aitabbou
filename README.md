@@ -35,8 +35,11 @@ I design and ship AI systems to production, from classic machine learning to LLM
 
 ## Featured
 
+## Featured
+
 <div align="center">
 <a href="https://github.com/samir-aitabbou/code-mode-bench"><img src="https://github-readme-stats.vercel.app/api/pin/?username=samir-aitabbou&repo=code-mode-bench&theme=transparent&hide_border=true&title_color=0F6E6E&icon_color=0F6E6E" alt="code-mode-bench"/></a>
+<a href="https://github.com/samir-aitabbou/contosopay-support-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=samir-aitabbou&repo=contosopay-support-platform&theme=transparent&hide_border=true&title_color=0F6E6E&icon_color=0F6E6E" alt="contosopay-support-platform"/></a>
 
 </div>
 
