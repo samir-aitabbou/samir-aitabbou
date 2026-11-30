@@ -46,9 +46,11 @@ I design and ship AI systems to production, from classic machine learning to LLM
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
 | **[code-mode-bench](https://github.com/samir-aitabbou/code-mode-bench)** | Controlled benchmark of Code Mode vs classic MCP tool calling on a single 24 GB GPU: 300 trials, automatic SQL grading, raw results and traces. [Read the write-up](https://samiraitabbou.hashnode.dev/i-benchmarked-code-mode-vs-classic-mcp-on-a-single-24-gb-gpu). | Python · vLLM · MCP · Docker |
+| **[contosopay-support-platform](https://github.com/samir-aitabbou/contosopay-support-platform)** | Multi-agent customer support on Microsoft Foundry: triage, specialist agents grounded on docs and live business tools, QA review and human approval for refunds. Evaluated with a labelled dataset and an LLM judge; CI on GitHub Actions. | Azure AI Foundry · Agent Framework · MCP · FastAPI |
+
 ## Writing
 
-- **[I Benchmarked Code Mode vs Classic MCP on a Single 24 GB GPU](https://samiraitabbou.hashnode.dev/code-mode-benchmark-24gb-gpu)** · 280 agent trials, two open models, six tasks
+- **[I Benchmarked Code Mode vs Classic MCP on a Single 24 GB GPU](https://samiraitabbou.hashnode.dev/i-benchmarked-code-mode-vs-classic-mcp-on-a-single-24-gb-gpu)** · 300 agent trials, two open models, six tasks
 - **[MCP vs Code Mode: What Actually Changes, and When to Use Which](https://samiraitabbou.hashnode.dev/mcp-vs-code-mode)** · a guide built from the primary sources
 - **[Cloud API or local infrastructure?](https://www.linkedin.com/feed/update/urn:li:activity:7434555048946388993/)** <sub>(FR)</sub> · cost study at 300 M tokens/month: ~$28,000 vs ~$3,300 in year one
 - **[Choosing embedding models for RAG](https://www.linkedin.com/pulse/optimiser-le-choix-des-mod%C3%A8les-dembeddings-pour-les-rag-ait-abbou-gmhue/)** <sub>(FR)</sub> · benchmark method and selection criteria
@@ -77,7 +79,7 @@ I design and ship AI systems to production, from classic machine learning to LLM
 **ML & DL** PyTorch · TensorFlow · scikit-learn · computer vision · anomaly detection<br/>
 **NLP & Speech** Transformers · Hugging Face · Docling · OCR · Whisper · pyannote<br/>
 **LLMs & GenAI** vLLM · Ollama · RAG · Qdrant · FAISS · Qwen2.5-VL · fine-tuning<br/>
-**AI Agents** Google ADK · OpenAI Agents SDK · LangChain · LangGraph · MCP · guardrails<br/>
+**AI Agents** Azure AI Foundry · Microsoft Agent Framework · Google ADK · OpenAI Agents SDK · LangChain · LangGraph · MCP · guardrails<br/>
 **Evaluation & MLOps** RAGAS · Langfuse · MLflow · Docker · Kubernetes · CI/CD · Terraform<br/>
 **Data** SQL · Pandas · GeoPandas · PostgreSQL/PostGIS · Spark · Kafka · Airflow · BigQuery
 
