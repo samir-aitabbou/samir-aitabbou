@@ -27,7 +27,7 @@ from xml.sax.saxutils import escape
 LOGIN = "samir-aitabbou"
 FEATURED = [
     "realtime-voice-agent-azure",
-    "contosopay-support-platform",
+    "Multi-Agent-Customer-Support-on-Azure-AI-Foundry",
     "code-mode-bench",
 ]
 OUT = Path(__file__).resolve().parents[1] / "assets" / "generated"
