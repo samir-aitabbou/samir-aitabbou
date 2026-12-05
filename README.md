@@ -33,12 +33,13 @@ I design and ship AI systems to production, from classic machine learning to LLM
 
 <br/>
 
-## Featured
+## Featured projects
 
 <div align="center">
-<a href="https://github.com/samir-aitabbou/code-mode-bench"><img src="https://github-readme-stats.vercel.app/api/pin/?username=samir-aitabbou&repo=code-mode-bench&theme=transparent&hide_border=true&title_color=0F6E6E&icon_color=0F6E6E" alt="code-mode-bench"/></a>
-<a href="https://github.com/samir-aitabbou/realtime-voice-agent-azure"><img src="https://github-readme-stats.vercel.app/api/pin/?username=samir-aitabbou&repo=realtime-voice-agent-azure&theme=transparent&hide_border=true&title_color=0F6E6E&icon_color=0F6E6E" alt="realtime-voice-agent-azure"/></a>
-<a href="https://github.com/samir-aitabbou/contosopay-support-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=samir-aitabbou&repo=contosopay-support-platform&theme=transparent&hide_border=true&title_color=0F6E6E&icon_color=0F6E6E" alt="contosopay-support-platform"/></a>
+
+<a href="https://github.com/samir-aitabbou/realtime-voice-agent-azure"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-realtime-voice-agent-azure-dark.svg"><img src="./assets/generated/repo-realtime-voice-agent-azure.svg" alt="realtime-voice-agent-azure" width="420"/></picture></a> <a href="https://github.com/samir-aitabbou/contosopay-support-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-contosopay-support-platform-dark.svg"><img src="./assets/generated/repo-contosopay-support-platform.svg" alt="contosopay-support-platform" width="420"/></picture></a>
+<br/>
+<a href="https://github.com/samir-aitabbou/code-mode-bench"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-code-mode-bench-dark.svg"><img src="./assets/generated/repo-code-mode-bench.svg" alt="code-mode-bench" width="420"/></picture></a>
 
 </div>
 
@@ -85,15 +86,18 @@ I design and ship AI systems to production, from classic machine learning to LLM
 **Evaluation & MLOps** RAGAS · Langfuse · MLflow · Docker · Kubernetes · CI/CD · Terraform<br/>
 **Data** SQL · Pandas · GeoPandas · PostgreSQL/PostGIS · Spark · Kafka · Airflow · BigQuery
 
-## GitHub activity
+## GitHub in numbers
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=samir-aitabbou&show_icons=true&count_private=true&hide_rank=true&hide=prs,issues,contribs,stars&custom_title=GitHub%20stats&theme=transparent&hide_border=true&title_color=0F6E6E&icon_color=0F6E6E" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samir-aitabbou&layout=compact&langs_count=6&theme=transparent&hide_border=true&title_color=0F6E6E" alt="Top languages"/>
-<br/>
-<img height="180" src="https://streak-stats.demolab.com/?user=samir-aitabbou&theme=transparent&hide_border=true&ring=0F6E6E&fire=0F6E6E&currStreakLabel=0F6E6E&sideNums=0F6E6E&sideLabels=808080&dates=808080" alt="Contribution streak"/>
-<br/>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=samir-aitabbou&custom_title=Activity&theme=minimal&hide_border=true&bg_color=00000000&color=808080&line=0F6E6E&point=0F6E6E&area=true&area_color=0F6E6E&title_color=0F6E6E" alt="Contribution activity graph"/>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/overview-dark.svg"><img src="./assets/generated/overview.svg" alt="GitHub overview" width="860"/></picture>
+<br/><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/activity-dark.svg"><img src="./assets/generated/activity.svg" alt="Contribution activity, last 52 weeks" width="860"/></picture>
+<br/><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/languages-dark.svg"><img src="./assets/generated/languages.svg" alt="Top languages across all repositories" width="860"/></picture>
+
+<sub>Generated daily by GitHub Actions from the GitHub API · private repositories are included in the counts, never named</sub>
+
 </div>
 
 ## Background
