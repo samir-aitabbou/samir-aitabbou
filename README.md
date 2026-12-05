@@ -37,6 +37,7 @@ I design and ship AI systems to production, from classic machine learning to LLM
 
 <div align="center">
 <a href="https://github.com/samir-aitabbou/code-mode-bench"><img src="https://github-readme-stats.vercel.app/api/pin/?username=samir-aitabbou&repo=code-mode-bench&theme=transparent&hide_border=true&title_color=0F6E6E&icon_color=0F6E6E" alt="code-mode-bench"/></a>
+<a href="https://github.com/samir-aitabbou/realtime-voice-agent-azure"><img src="https://github-readme-stats.vercel.app/api/pin/?username=samir-aitabbou&repo=realtime-voice-agent-azure&theme=transparent&hide_border=true&title_color=0F6E6E&icon_color=0F6E6E" alt="realtime-voice-agent-azure"/></a>
 <a href="https://github.com/samir-aitabbou/contosopay-support-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=samir-aitabbou&repo=contosopay-support-platform&theme=transparent&hide_border=true&title_color=0F6E6E&icon_color=0F6E6E" alt="contosopay-support-platform"/></a>
 
 </div>
@@ -46,6 +47,7 @@ I design and ship AI systems to production, from classic machine learning to LLM
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
 | **[code-mode-bench](https://github.com/samir-aitabbou/code-mode-bench)** | Controlled benchmark of Code Mode vs classic MCP tool calling on a single 24 GB GPU: 300 trials, automatic SQL grading, raw results and traces. [Read the write-up](https://samiraitabbou.hashnode.dev/i-benchmarked-code-mode-vs-classic-mcp-on-a-single-24-gb-gpu). | Python · vLLM · MCP · Docker |
+| **[realtime-voice-agent-azure](https://github.com/samir-aitabbou/realtime-voice-agent-azure)** | Real-time speech-to-speech voice agent: a Microsoft Foundry agent answers out loud over one WebSocket, handles barge-in and semantic end-of-turn detection. FastAPI relay with keyless Entra ID auth, web console with a live protocol-event inspector, agent and voice config defined as code. [Watch the demo](https://github.com/samir-aitabbou/realtime-voice-agent-azure/blob/main/docs/media/voice-agent-demo.mp4). | Azure Speech Voice Live · Foundry Agent Service · Entra ID · FastAPI · WebSocket |
 | **[contosopay-support-platform](https://github.com/samir-aitabbou/contosopay-support-platform)** | Multi-agent customer support on Microsoft Foundry: triage, specialist agents grounded on docs and live business tools, QA review and human approval for refunds. Evaluated with a labelled dataset and an LLM judge; CI on GitHub Actions. | Azure AI Foundry · Agent Framework · MCP · FastAPI |
 
 ## Writing
@@ -77,7 +79,7 @@ I design and ship AI systems to production, from classic machine learning to LLM
 <br/>
 
 **ML & DL** PyTorch · TensorFlow · scikit-learn · computer vision · anomaly detection<br/>
-**NLP & Speech** Transformers · Hugging Face · Docling · OCR · Whisper · pyannote<br/>
+**NLP & Speech** Transformers · Hugging Face · Docling · OCR · Whisper · pyannote · Azure AI Speech (Voice Live, STT/TTS) · Azure AI Language<br/>
 **LLMs & GenAI** vLLM · Ollama · RAG · Qdrant · FAISS · Qwen2.5-VL · fine-tuning<br/>
 **AI Agents** Azure AI Foundry · Microsoft Agent Framework · Google ADK · OpenAI Agents SDK · LangChain · LangGraph · MCP · guardrails<br/>
 **Evaluation & MLOps** RAGAS · Langfuse · MLflow · Docker · Kubernetes · CI/CD · Terraform<br/>
