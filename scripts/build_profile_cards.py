@@ -26,6 +26,7 @@ from xml.sax.saxutils import escape
 
 LOGIN = "samir-aitabbou"
 FEATURED = [
+    "claims-vision-azure",
     "realtime-voice-agent-azure",
     "multilingual-messenger-azure",
     "Multi-Agent-Customer-Support-on-Azure-AI-Foundry",
