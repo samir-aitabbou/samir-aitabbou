@@ -10,10 +10,7 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/samir-ait-abbou-b5090a1bb/"><img src="https://img.shields.io/badge/LinkedIn-0F6E6E?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://samiraitabbou.hashnode.dev"><img src="https://img.shields.io/badge/Blog-0F6E6E?style=flat-square&logo=hashnode&logoColor=white" alt="Blog"/></a>
-<a href="https://portfolio-liart-seven-83.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F6E6E?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:samir.1.aitabbou@gmail.com"><img src="https://img.shields.io/badge/Email-0F6E6E?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/samir-ait-abbou-b5090a1bb/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://samiraitabbou.hashnode.dev"><b>Blog</b></a> &nbsp;·&nbsp; <a href="https://portfolio-liart-seven-83.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="mailto:samir.1.aitabbou@gmail.com"><b>Email</b></a>
 
 </div>
 
